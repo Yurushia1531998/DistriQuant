@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+accelerate==1.12.0
+datasets==2.14.6
+dill==0.3.7
+fsspec==2023.10.0
+huggingface-hub==0.36.0
+multiprocess==0.70.15
+numpy==1.26.4
+protobuf==6.31.1
+pyarrow==11.0.0
+safetensors==0.6.2
+sentencepiece==0.2.1
+tokenizers==0.22.1
+torch==2.7.1+cu118
+tqdm==4.67.1
+transformers==4.57.1
