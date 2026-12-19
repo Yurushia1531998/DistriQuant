@@ -1,6 +1,13 @@
-# DistriQuant [ICLR 2027]
+# DistriQuant (ICLR 2027)
+Official implementation of **DistriQuant: Beyond
+Reconstruction for Robust Binary LLMs**.
 
 This repository contains DistriQuant'code, plus the ARB-RC and ARB-X baselines. 
+
+DistriQuant improves the robustness of binary LLM
+quantization under calibration distribution shifts
+through covariance-balanced alignment and salient
+weight allocation.
 
 ## Install
 
