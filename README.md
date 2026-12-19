@@ -1,6 +1,6 @@
 # DistriQuant
 
-This repository contains DistriQuant's covariance whitening cosine mask selection, plus the ARB-RC and ARB-X baselines. The standard settings are built into the command-line defaults.
+This repository contains DistriQuant'code, plus the ARB-RC and ARB-X baselines. 
 
 ## Install
 
@@ -12,7 +12,7 @@ python3 -m venv .venv
 export QWEN_PYTHON="$PWD/.venv/bin/python"
 ```
 
-For Llama, install `requirements-llama2.txt` in a compatible environment and set `LLAMA_PYTHON` to its Python executable. The original runs used `arbllm_new` for Qwen, `arbllm_5_new` for Llama quantization, and `lm_eval_2_new` for Llama/OPT QA. Environment snapshots are in `environments/`. Llama downloads require Hugging Face access. Set `HF_TOKEN` in your environment. Model weights and datasets are downloaded separately.
+For Llama, install `requirements-llama2.txt` in a compatible environment. The original runs used `arbllm_new` for Qwen, `arbllm_5_new` for Llama quantization, and `lm_eval_2_new` for Llama/OPT QA. Environment snapshots are in `environments/`. Llama downloads require Hugging Face access. Set `HF_TOKEN` in your environment. Model weights and datasets are downloaded separately.
 
 ## Run an experiment
 
